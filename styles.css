@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.cabecalho {
+  background-color: #00882c;
+  padding: 15px 200px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.contato {
+  color: #fff;
+  font-size: 12px;
+  font-family: Roboto, sans-serif;
+  display: flex;
+  gap: 20px;
+}
+
+.contato a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.menu > ul {
+  color: #fff;
+  font-size: 12px;
+  font-family: Roboto, sans-serif;
+  font-weight: 600;
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.menu a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
